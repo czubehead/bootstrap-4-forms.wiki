@@ -82,6 +82,8 @@ Instead, here is a picture showing different parts of the rendering process:
 
 ![renderer parts](renderer-parts.png)
 
+The image is high-enough-res, <a href="renderer-parts.png" target="_blank">open it in a new tab.</a>
+
 (the controls were horizontally stretched)
 
 ## How to customize

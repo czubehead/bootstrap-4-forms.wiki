@@ -5,8 +5,8 @@ I strongly suggest you read the [What does what](#what-does-what) section below
 
 Contents:
 
-- [Renderer configuration, customization](renderer-configuration.md)
-- [Options recognized by renderer](renderer-options.md)
+- [Renderer configuration, customization](renderer-configuration)
+- [Options recognized by renderer](renderer-options)
 
 <h2 id="what-does-what">What does what</h2>
 
